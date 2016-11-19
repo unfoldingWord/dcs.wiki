@@ -40,6 +40,11 @@ __Note:__ Do not switch to the develop branch before you have finished the steps
     cd ~/Projects/go
     go get gopkg.in/yaml.v2
 
+### Create a sym-link to the gogs-custom repository
+
+    cd ~/Projects/go/src/code.gitea.io/gitea
+    ln -s ~/Projects/gogs-custom custom
+
 ## Configure IntelliJ
 
 ### Create a new IntelliJ project - New from source
@@ -59,7 +64,7 @@ See [[https://intellij-support.jetbrains.com/hc/en-us/community/posts/207009225-
 
 * Run > Edit configurations
 * Add "Go Application"
-* Name it "Go build"
+* Name it "Run_Gitea". This is the name IntelliJ will use for the executable, it should be ignored in .gitignore.
 * Run kind = "File"
 * File = "/home/team43/Projects/go/src/code.gitea.io/gitea/main.go"
 * Output directory = "/home/team43/Projects/go/src/code.gitea.io/gitea"
