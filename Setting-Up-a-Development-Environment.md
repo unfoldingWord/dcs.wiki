@@ -73,3 +73,11 @@ See [[https://intellij-support.jetbrains.com/hc/en-us/community/posts/207009225-
 
 __You should now be able to run and debug Gitea/Gogs in IntelliJ__
 
+## Unit testing in IntelliJ
+
+I added a "Go Test" configuration running all the tests in a directory, as described in the [documentation for the plugin](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#running-tests)
+
+Note: I was receiving an error during testing that said `security/pam_appl.h` was not found. I resolved this by installing `libpam0g-dev`:
+
+     sudo apt-get install libpam0g-dev
+
