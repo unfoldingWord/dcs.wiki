@@ -64,7 +64,7 @@ See [[https://intellij-support.jetbrains.com/hc/en-us/community/posts/207009225-
 
 * Run > Edit configurations
 * Add "Go Application"
-* Name it "Run_Gitea". This is the name IntelliJ will use for the executable, it should be ignored in .gitignore.
+* Name it "gitea". This is the name IntelliJ will use for the executable, it should be ignored in .gitignore.
 * Run kind = "File"
 * File = "/home/team43/Projects/go/src/code.gitea.io/gitea/main.go"
 * Output directory = "/home/team43/Projects/go/src/code.gitea.io/gitea"
