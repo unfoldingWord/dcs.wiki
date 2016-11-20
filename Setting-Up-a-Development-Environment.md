@@ -53,6 +53,11 @@ See [[https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentati
 * File > Settings > Languages & Frameworks > Go > Go Libraries
 * Add ~/Projects/go/src/code.gitea.io/gitea to "Project libraries"
 
+### Add the GO SDK for this project
+
+* File > Project Structure > Project > Project SDK > New > GO SDK
+* Select the directory where GO was installed (not your project directory)
+
 ### If you get "EditorConfig is overriding code style settings for this file" click OK.
 
 See [[https://intellij-support.jetbrains.com/hc/en-us/community/posts/207009225-EditorConfig-is-overriding-code-style-settings-for-this-file]]
