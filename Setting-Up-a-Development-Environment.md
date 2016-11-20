@@ -35,13 +35,10 @@ __Note:__ Do not switch to the develop branch before you have finished the steps
 
     git remote add myfork https://github.com/phillip-hopper/gogs.git
 
-### Get the yaml dependency
-
-    cd ~/Projects/go
-    go get gopkg.in/yaml.v2
-
 ### Create a sym-link to the gogs-custom repository
 
+    cd ~/Projects
+    git clone git@github.com:unfoldingWord-dev/gogs-custom.git
     cd ~/Projects/go/src/code.gitea.io/gitea
     ln -s ~/Projects/gogs-custom custom
 
