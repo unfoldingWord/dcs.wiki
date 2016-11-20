@@ -83,3 +83,7 @@ Note: I was receiving an error during testing that said `security/pam_appl.h` wa
 
      sudo apt-get install libpam0g-dev
 
+Note: when the yaml library was updated, I started receiving an error saying `gopkg.in/check.v1` was missing. This is a dependency of the yaml library that is only needed for unit testing:
+
+    go get gopkg.in/check.v1
+
