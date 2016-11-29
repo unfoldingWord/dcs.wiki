@@ -4,7 +4,15 @@ Follow these instruction for Ubuntu/Xubuntu: [[https://www.digitalocean.com/comm
 
 __Note:__ I used `~/Projects/go` as `GOPATH`.
 
-### Get the source code
+## Get the source code
+
+### Download and install go-bindata
+
+This is needed to package the localization files. After you update a `locale_LANG.ini` file, run `make bindata` to package it.
+
+    cd ~/Projects/go
+    go get -u github.com/jteeuwen/go-bindata
+    go install github.com/jteeuwen/go-bindata/go-bindata
 
 ### Download and build Gitea
 
