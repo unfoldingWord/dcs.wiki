@@ -9,3 +9,4 @@ Here is a in-progress list of items that we should ensure we are testing for:
   * New user registration sends email to user
 * "Code" is renamed as "Files" in top left tab of repo, with a font awesome file icon
 * Web editor works
+* Battery of tests against API
