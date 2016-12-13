@@ -19,3 +19,7 @@ Here is a in-progress list of items that we should ensure we are testing for:
 * Create public and private repos
 * Access to private repos is restricted
 * Edit file formats: .txt, .md, .usfm, .json, .yml
+* Watch/unwatch
+* Star/unstar
+* Fork
+* Download zip, gz, individual file, from branch/tag/commit
