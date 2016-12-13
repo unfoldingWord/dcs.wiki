@@ -5,8 +5,17 @@ Here is a in-progress list of items that we should ensure we are testing for:
 * Avatars persist across updates
 * Emails are sent to appropriate parties on appropriate actions
   * When someone is assigned an issue, they are emailed
-  * Comments on issues send emails to parties included on that issue (owner, assignee, commenters get emails)
+  * Comments on issues send emails to parties included on that issue (owner, assignee, commentors get emails)
   * New user registration sends email to user
 * "Code" is renamed as "Files" in top left tab of repo, with a font awesome file icon
 * Web editor works
 * Battery of tests against API
+
+* Log in, log out.
+* Options not available if not logged in: explore, private repos
+* Options available if logged in
+* Register new user
+* User can cancel registration - all info and repos deleted
+* Create public and private repos
+* Access to private repos is restricted
+* Edit file formats: .txt, .md, .usfm, .json, .yml
