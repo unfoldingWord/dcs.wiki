@@ -23,3 +23,5 @@ Here is a in-progress list of items that we should ensure we are testing for:
 * Star/unstar
 * Fork
 * Download zip, gz, individual file, from branch/tag/commit
+* Clone and push to public repo
+* Clone and push to private repo
