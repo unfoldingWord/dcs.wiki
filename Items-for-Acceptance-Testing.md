@@ -10,6 +10,7 @@ Here is a in-progress list of items that we should ensure we are testing for:
 * "Code" is renamed as "Files" in top left tab of repo, with a font awesome file icon
 * Web editor works
 * Battery of tests against API
+* License file is created in new repos as `LICENSE.md` with correct CC BY-SA text
 
 * Log in, log out.
 * Options not available if not logged in: explore, private repos
