@@ -10,7 +10,7 @@ Here is a in-progress list of items that we should ensure we are testing for:
 * [ ] Access to private repos is restricted
 * [ ] License file is created in new repos as `LICENSE.md` with correct CC BY-SA text
 * [ ] Scrub tool functions for a repo
-* [ ] Google Analytics code present
+* [x] Google Analytics code present
 * [ ] Webhook(s) are trigged on push and/or web editor commit
 * [ ] TOC yaml files link to the correct places within the repo
 * [ ] Create private repo option disabled for regular users (unless user is an admin)
@@ -30,14 +30,22 @@ Here is a in-progress list of items that we should ensure we are testing for:
   * [ ] New user registration sends email to user
 * [ ] Web editor works
 * [ ] Battery of tests against API
+  * [x] Create repo
+  * [x] Get repo
+  * [x] Delete repo
+  * [x] Get list of all repos
+  * [x] Get list of repos for user
+  * [x] Check that "username" is in output of repo list
 * [ ] Log in, log out.
 * [ ] Register new user
 * [ ] User can cancel registration - all info and repos deleted
-* [ ] Create public repos
+* [x] Create public repos
 * [ ] Edit file formats: .txt, .md, .usfm, .json, .yml/yaml
 * [ ] Watch/unwatch
 * [ ] Star/unstar
-* [ ] Download zip, gz, individual file, from branch/tag/commit
-* [ ] Clone and push to repo
-  * [ ] Over SSH
-  * [ ] Over HTTPS
+* [x] Download zip, gz, individual file, from branch/tag/commit
+* [x] Clone and push to repo
+  * [x] Over SSH
+  * [x] Over HTTPS
+
+Items checked above are being tested against production via https://github.com/unfoldingWord-dev/nagios_plugins/blob/master/gogs_acceptance_test.sh .
