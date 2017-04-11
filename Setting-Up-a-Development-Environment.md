@@ -56,6 +56,21 @@ __Note:__ Do not switch to the develop branch before you have finished the steps
 
 See [[https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation]].
 
+First, install the Golang plugin in IntelliJ:
+
+* File > Settings > Plugins
+* Click the "Install JetBrains plugin..." button. A dialog called "Browse JetBrains Plugins" will open.
+* Type "Go" into the search box in the top-left corner of the dialog.
+* Select "Go (LANGUAGES)" from the list.
+* Click the green "Install" button in the right pane.
+* When installation is finished, restart IntelliJ.
+
+Next, create a new project using the Gitea source you cloned:
+
+* File > New > Project from Existing Sources...
+* In the dialog that open, select the `~/Projects/go/src/code.gitea.io/gitea` directory and click "OK."
+* TO BE CONTINUED...
+
 ### Add the gitea directory to go libraries for this project
 
 * File > Settings > Languages & Frameworks > Go > Go Libraries
