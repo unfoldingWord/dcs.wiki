@@ -1,10 +1,10 @@
 ## Install Go (golang) if not already installed
 
+__Note:__ As of 12 APR 2017 these steps require Go 1.7 or greater, so modify the Go installation instructions accordingly.
+
 Follow these instruction for Ubuntu/Xubuntu: [[https://www.digitalocean.com/community/tutorials/how-to-install-go-1-6-on-ubuntu-16-04]].
 
 __Note:__ I used `~/Projects/go` as `GOPATH`.
-
-__Note:__ As of 12 APR 2017 these steps require Go 1.7 or greater.
 
 ## Get the source code
 
