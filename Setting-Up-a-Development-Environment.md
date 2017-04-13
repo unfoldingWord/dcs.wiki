@@ -84,7 +84,7 @@ Next, create a new project using the Gitea source you cloned:
 * File > Settings > Languages & Frameworks > Go > Go Libraries
 * Add ~/Projects/go/src/code.gitea.io/gitea to "Project libraries"
 
-### Add the GO SDK for this project
+### Add the GO SDK for this project (if not done already)
 
 * File > Project Structure > Project > Project SDK > New > GO SDK
 * Select the directory where GO was installed (not your project directory)
