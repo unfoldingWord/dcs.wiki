@@ -60,8 +60,8 @@ See [[https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentati
 
 First, install the Golang plugin in IntelliJ:
 
-1 File > Settings > Plugins
-1 Click the "Install JetBrains plugin..." button. A dialog called "Browse JetBrains Plugins" will open.
+-1 File > Settings > Plugins
+-1 Click the "Install JetBrains plugin..." button. A dialog called "Browse JetBrains Plugins" will open.
 1 Type "Go" into the search box in the top-left corner of the dialog.
 1 Select "Go (LANGUAGES)" from the list.
 1 Click the green "Install" button in the right pane.
