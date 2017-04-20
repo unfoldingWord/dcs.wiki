@@ -60,34 +60,34 @@ See [[https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentati
 
 First, install the Golang plugin in IntelliJ:
 
-1. File > Settings > Plugins
-1. Click the "Install JetBrains plugin..." button. A dialog called "Browse JetBrains Plugins" will open.
-1. Type "Go" into the search box in the top-left corner of the dialog.
-1. Select "Go (LANGUAGES)" from the list.
-1. Click the green "Install" button in the right pane.
-1. When installation is finished, restart IntelliJ.
+* File > Settings > Plugins
+* Click the "Install JetBrains plugin..." button. A dialog called "Browse JetBrains Plugins" will open.
+* Type "Go" into the search box in the top-left corner of the dialog.
+* Select "Go (LANGUAGES)" from the list.
+* Click the green "Install" button in the right pane.
+* When installation is finished, restart IntelliJ.
 
 Next, create a new project using the Gitea source you cloned:
 
-1. File > New > Project from Existing Sources...
-1. In the dialog that open, select the `~/Projects/go/src/code.gitea.io/gitea` directory and click "OK."
-1. Select "Create project from existing sources" and click "Next."
-1. Leave the project name as "gitea" and click "Next."
-1. Click "Next" until you get to "Please select the Go SDK for this module."
-1. Click "Configure."
-1. Select the Go installation directory, probably `/usr/local/go`, and click "OK."
-1. If Python is detected, clear the check box.
-1. Click "Finish."
+* File > New > Project from Existing Sources...
+* In the dialog that open, select the `~/Projects/go/src/code.gitea.io/gitea` directory and click "OK."
+* Select "Create project from existing sources" and click "Next."
+* Leave the project name as "gitea" and click "Next."
+* Click "Next" until you get to "Please select the Go SDK for this module."
+* Click "Configure."
+* Select the Go installation directory, probably `/usr/local/go`, and click "OK."
+* If Python is detected, clear the check box.
+* Click "Finish."
 
 ### Add the gitea directory to go libraries for this project
 
-1. File > Settings > Languages & Frameworks > Go > Go Libraries
-1. Add ~/Projects/go/src/code.gitea.io/gitea to "Project libraries"
+* File > Settings > Languages & Frameworks > Go > Go Libraries
+* Add ~/Projects/go/src/code.gitea.io/gitea to "Project libraries"
 
 ### Add the GO SDK for this project (if not done already)
 
-1. File > Project Structure > Project > Project SDK > New > GO SDK
-1. Select the directory where GO was installed (not your project directory)
+* File > Project Structure > Project > Project SDK > New > GO SDK
+* Select the directory where GO was installed (not your project directory)
 
 ### If you get "EditorConfig is overriding code style settings for this file" click OK.
 
@@ -95,14 +95,14 @@ See [[https://intellij-support.jetbrains.com/hc/en-us/community/posts/207009225-
 
 ### Add a run configuration for building and testing
 
-1. Run > Edit configurations
-1. Add "Go Application"
-1. Name it "gitea". This is the name IntelliJ will use for the executable, it should be ignored in .gitignore.
-1. Run kind = "File"
-1. File = "/home/team43/Projects/go/src/code.gitea.io/gitea/main.go"
-1. Output directory = "/home/team43/Projects/go/src/code.gitea.io/gitea"
-1. Working directory = "/home/team43/Projects/go/src/code.gitea.io/gitea"
-1. Program arguments = "web"
+* Run > Edit configurations
+* Add "Go Application"
+* Name it "gitea". This is the name IntelliJ will use for the executable, it should be ignored in .gitignore.
+* Run kind = "File"
+* File = "/home/team43/Projects/go/src/code.gitea.io/gitea/main.go"
+* Output directory = "/home/team43/Projects/go/src/code.gitea.io/gitea"
+* Working directory = "/home/team43/Projects/go/src/code.gitea.io/gitea"
+* Program arguments = "web"
 
 __You should now be able to run and debug Gitea/Gogs in IntelliJ__
 
