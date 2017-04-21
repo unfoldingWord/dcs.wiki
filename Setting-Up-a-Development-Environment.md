@@ -75,7 +75,7 @@ Next, create a new project using the Gitea source you cloned:
 * Leave the project name as "gitea" and click "Next."
 * Click "Next" until you get to "Please select the Go SDK for this module."
 * Click "Configure."
-* Select the Go installation directory, probably `/usr/local/go`, and click "OK."
+* Select the Go installation directory, probably `/usr/local/go` or possibly $(echo $GOROOT) and click "OK."
 * If Python is detected, clear the check box.
 * Click "Finish."
 
