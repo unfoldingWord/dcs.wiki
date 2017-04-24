@@ -104,6 +104,14 @@ See [[https://intellij-support.jetbrains.com/hc/en-us/community/posts/207009225-
 * Working directory = "/home/team43/Projects/go/src/code.gitea.io/gitea"
 * Program arguments = "web"
 
+### Assign a module to the project
+
+* File > Project Structure
+* Add > New Module > go > Next
+* select Previously established SDK
+* Next > name gitea
+* Finish
+
 __You should now be able to run and debug Gitea/Gogs in IntelliJ__
 
 ## Unit testing in IntelliJ
