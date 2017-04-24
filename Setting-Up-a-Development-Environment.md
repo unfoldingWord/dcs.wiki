@@ -108,11 +108,14 @@ See [[https://intellij-support.jetbrains.com/hc/en-us/community/posts/207009225-
 
 * File > Project Structure
 * Add > New Module > go > Next
-* select Previously established SDK
+* Select Previously established SDK
 * Next > name gitea
 * Finish
 
-__You should now be able to run and debug Gitea/Gogs in IntelliJ__
+__You should now be able to run and debug Gitea/Gogs__
+ 
+* in IntelliJ Run > Run 'gitea'
+* In local web browser enter URL: localhost:3000
 
 ## Unit testing in IntelliJ
 
