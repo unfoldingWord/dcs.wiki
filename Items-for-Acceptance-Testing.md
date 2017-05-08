@@ -5,7 +5,7 @@ Here is a in-progress list of items that we should ensure we are testing for:
 
 * [ ] Avatars persist across updates
 * [ ] "Code" is renamed as "Files" in top left tab of repo, with a font awesome file icon
-* [ ] Options not available if not logged in: explore, private repos
+* [ ] Options not available if not logged in: explore, private repos (not just removed from header, but get a 404 page)
 * [ ] Options available if logged in: explore
 * [ ] Access to private repos is restricted
 * [ ] License file is created in new repos as `LICENSE.md` with correct CC BY-SA text
