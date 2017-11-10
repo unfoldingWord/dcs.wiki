@@ -22,8 +22,8 @@ Here is a in-progress list of items that we should ensure we are testing for:
 
 ## Acceptance Tests
 
-* [ ] Any user can fork from any public repo
-* [ ] Any user can create a PR for any public repo
+* [x] Any user can fork from any public repo
+* [x] Any user can create a PR for any public repo
 * [ ] Emails are sent to appropriate parties on appropriate actions
   * [ ] When someone is assigned an issue, they are emailed
   * [ ] Comments on issues send emails to parties included on that issue (owner, assignee, commentors get emails)
@@ -37,7 +37,7 @@ Here is a in-progress list of items that we should ensure we are testing for:
   * [x] Get list of repos for user
   * [x] Check that "username" is in output of repo list
 * [ ] Log in, log out.
-* [ ] Register new user
+* [x] Register new user
 * [ ] User can cancel registration - all info and repos deleted
 * [x] Create public repos
 * [ ] Edit file formats: .txt, .md, .usfm, .json, .yml/yaml
