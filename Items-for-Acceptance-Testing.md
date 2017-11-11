@@ -14,7 +14,7 @@ Here is a in-progress list of items that we should ensure we are testing for:
 * [ ] Webhook(s) are trigged on push and/or web editor commit
 * [ ] TOC yaml files link to the correct places within the repo
 * [ ] Create private repo option disabled for regular users (unless user is an admin)
-* [ ] Able to delete a user
+* [x] Admin is able to delete a user
 * [ ] Hashtag feature
   * [ ] Hashtagged items appear as links on pages
   * [ ] /hashtag tab and location appear on 'ubn' and 'ubc' repos
