@@ -28,15 +28,15 @@ Here is a in-progress list of items that we should ensure we are testing for:
   * [ ] When someone is assigned an issue, they are emailed
   * [ ] Comments on issues send emails to parties included on that issue (owner, assignee, commentors get emails)
   * [ ] New user registration sends email to user
-* [ ] Web editor works
-* [ ] Battery of tests against API
+* [x] Web editor works
+* [x] Battery of tests against API
   * [x] Create repo
   * [x] Get repo
   * [x] Delete repo
   * [x] Get list of all repos
   * [x] Get list of repos for user
   * [x] Check that "username" is in output of repo list
-* [ ] Log in, log out.
+* [x] Log in, log out.
 * [x] Register new user
 * [ ] User can cancel registration - all info and repos deleted
 * [x] Create public repos
@@ -48,4 +48,4 @@ Here is a in-progress list of items that we should ensure we are testing for:
   * [x] Over SSH
   * [x] Over HTTPS
 
-Items checked above are being tested against production via https://github.com/unfoldingWord-dev/nagios_plugins/blob/master/gogs_acceptance_test.sh .
+Items checked above are being tested against production via https://github.com/unfoldingWord-dev/nagios_plugins/blob/master/gogs_acceptance_test.sh, or by the integration test suite.
