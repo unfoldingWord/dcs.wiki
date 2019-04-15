@@ -16,6 +16,7 @@ Here is a in-progress list of items that we should ensure we are testing for:
 * [ ] TOC yaml files link to the correct places within the repo
 * [ ] Create private repo option disabled for regular users (unless user is an admin)
 * [x] Admin is able to delete a user
+* [ ] Preview tab in the repo home page for viewing on Door43
 
 ~~* [ ] Hashtag feature~~
   ~~* [ ] Hashtagged items appear as links on pages~~
